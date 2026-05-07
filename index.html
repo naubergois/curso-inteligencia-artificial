@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curso de Inteligência Artificial - Fundamentos, Modelos e Vibe Coding">
+    <title>Curso IA & Engenharia de Prompt</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="highlight">IA</span>Course_
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#intro">01. Fundamentos</a></li>
+                <li><a href="#modelos">02. Modelos</a></li>
+                <li><a href="#tecnicas">03. Técnicas Avançadas</a></li>
+                <li><a href="#vibe-coding">04. Vibe Coding</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção 1: Introdução e Fundamentos -->
+        <section id="intro" class="glass-panel section-container">
+            <h1>Fundamentos em <span class="highlight-text">LLMs</span> e Prompting</h1>
+            <p class="subtitle">A base teórica sobre Modelos de Linguagem de Grande Escala (LLMs) e a importância vital da Engenharia de Prompt.</p>
+            
+            <div class="content-grid">
+                <div class="text-content">
+                    <h3>O que são LLMs?</h3>
+                    <p>Grandes Modelos de Linguagem são redes neurais treinadas em vastas quantidades de texto para prever, gerar e compreender a linguagem humana em um nível sem precedentes.</p>
+                    
+                    <h3>A Arte do Prompt</h3>
+                    <p>A Engenharia de Prompt é o processo de estruturar o texto para ser interpretado e compreendido por um modelo de IA generativa. Um bom prompt é a diferença entre uma resposta medíocre e um resultado excepcional.</p>
+                    
+                    <div class="prompt-types">
+                        <div class="type-badge">Zero-Shot</div>
+                        <div class="type-badge">One-Shot</div>
+                        <div class="type-badge">Few-Shot</div>
+                    </div>
+                </div>
+
+                <div class="interactive-panel">
+                    <h3>Infográfico: Processamento de Tokens</h3>
+                    <div class="token-demo" id="tokenDemo">
+                        <input type="text" id="tokenInput" placeholder="Digite uma frase aqui..." value="A inteligência artificial transforma o mundo">
+                        <div class="token-output" id="tokenOutput">
+                            <!-- Tokens gerados via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glossary">
+                <h3>Glossário Técnico</h3>
+                <div class="glossary-grid">
+                    <div class="glossary-item">
+                        <dt>LLM</dt>
+                        <dd>Large Language Model (Modelo de Linguagem Grande).</dd>
+                    </div>
+                    <div class="glossary-item">
+                        <dt>Context Window</dt>
+                        <dd>O "tamanho da memória" de curto prazo do modelo para uma única conversa (medido em tokens).</dd>
+                    </div>
+                    <div class="glossary-item">
+                        <dt>Temperature</dt>
+                        <dd>Parâmetro que controla a aleatoriedade (criatividade vs determinismo) das respostas geradas.</dd>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Guia de Modelos -->
+        <section id="modelos" class="glass-panel section-container">
+            <h2>Guia de <span class="highlight-text">Modelos</span> de Mercado</h2>
+            <p class="subtitle">Explorando as particularidades, forças e casos de uso de cada modelo líder.</p>
+
+            <div class="table-container">
+                <table class="modern-table">
+                    <thead>
+                        <tr>
+                            <th>Modelo</th>
+                            <th>Empresa</th>
+                            <th>Capacidade de Contexto</th>
+                            <th>Gratuito vs Pago</th>
+                            <th>Especialidade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ChatGPT (GPT-4o)</strong></td>
+                            <td>OpenAI</td>
+                            <td>128k Tokens</td>
+                            <td>Freemium (Limites no Plus)</td>
+                            <td>Análise de dados, Uso Geral, GPTs customizados</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Gemini 1.5 Pro</strong></td>
+                            <td>Google</td>
+                            <td>Até 2M Tokens</td>
+                            <td>Freemium (Gemini Advanced)</td>
+                            <td>Janela massiva de contexto, Integração Ecossistema Google</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Claude 3.5 Sonnet</strong></td>
+                            <td>Anthropic</td>
+                            <td>200k Tokens</td>
+                            <td>Freemium (Claude Pro)</td>
+                            <td>Escrita natural, Artifacts (UI/Código), Análise de documentos</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DeepSeek V3</strong></td>
+                            <td>DeepSeek</td>
+                            <td>64k - 128k Tokens</td>
+                            <td>Aberto/API Baixo Custo</td>
+                            <td>Eficiência de custo, Performance avançada em matemática e código</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Qwen 2.5</strong></td>
+                            <td>Alibaba Cloud</td>
+                            <td>128k Tokens</td>
+                            <td>Open Source / API</td>
+                            <td>Suporte multilíngue excepcional, Ótimos benchmarks globais</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-front">
+                        <h3>ChatGPT</h3>
+                        <span>Dica Rápida ➔</span>
+                    </div>
+                    <div class="card-back">
+                        <p>Use "Data Analyst" para subir arquivos CSV e pedir gráficos automáticos sem programar.</p>
+                    </div>
+                </div>
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-front">
+                        <h3>Gemini</h3>
+                        <span>Dica Rápida ➔</span>
+                    </div>
+                    <div class="card-back">
+                        <p>Use o workspace integration (@Google Drive) para buscar informações diretamente de seus docs.</p>
+                    </div>
+                </div>
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-front">
+                        <h3>Claude</h3>
+                        <span>Dica Rápida ➔</span>
+                    </div>
+                    <div class="card-back">
+                        <p>Peça para criar uma interface web e ele usará os "Artifacts" para renderizar ao lado do chat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Técnicas Avançadas -->
+        <section id="tecnicas" class="glass-panel section-container">
+            <h2>Técnicas <span class="highlight-text">Avançadas</span></h2>
+            <p class="subtitle">Métodos estruturados para resolver problemas complexos com IA.</p>
+
+            <div class="advanced-grid">
+                <!-- Chain of Thought -->
+                <div class="cot-container">
+                    <h3>Chain of Thought (CoT)</h3>
+                    <p>Força o modelo a "pensar passo a passo", reduzindo alucinações e melhorando o raciocínio lógico.</p>
+                    
+                    <div class="toggle-container">
+                        <button id="btn-antes" class="active" onclick="switchCot('antes')">Antes (Prompt Básico)</button>
+                        <button id="btn-depois" onclick="switchCot('depois')">Depois (CoT)</button>
+                    </div>
+                    
+                    <div id="cot-content" class="code-block">
+                        <code>
+<span class="comment">// Prompt Simples</span>
+"Se eu tenho 5 maçãs, dou 2 para João, compro mais 3, e corto metade de uma ao meio, quantas maçãs inteiras eu tenho?"
+
+<span class="error">Resposta (Muitas vezes incorreta): "Você tem 5 maçãs."</span>
+                        </code>
+                    </div>
+                </div>
+
+                <!-- ReAct Flowchart -->
+                <div class="react-container">
+                    <h3>ReAct (Reason + Act)</h3>
+                    <p>Combina o raciocínio em texto natural com a capacidade de executar ações (ex: chamar APIs, buscar na web).</p>
+                    
+                    <div class="mermaid-diagram" id="reactDiagram">
+                        <!-- O diagrama será desenhado com CSS e divs para manter a estética nativa -->
+                        <div class="react-step step-reason">
+                            <span class="step-title">Reason (Pensamento)</span>
+                            <span class="step-desc">"Preciso descobrir o clima atual em São Paulo para responder."</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                        <div class="react-step step-act">
+                            <span class="step-title">Act (Ação/Ferramenta)</span>
+                            <span class="step-desc">Tool Call: <code>get_weather("São Paulo")</code></span>
+                        </div>
+                        <div class="arrow">↓</div>
+                        <div class="react-step step-obs">
+                            <span class="step-title">Observation (Observação)</span>
+                            <span class="step-desc">Retorno da API: "24°C, Ensolarado"</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                        <div class="react-step step-ans">
+                            <span class="step-title">Final Answer (Resposta)</span>
+                            <span class="step-desc">"Atualmente faz 24°C e está ensolarado em SP."</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Vibe Coding -->
+        <section id="vibe-coding" class="glass-panel section-container">
+            <h2>A Era do <span class="highlight-text">Vibe Coding</span></h2>
+            <p class="subtitle">Programação baseada em intenção, fluidez e refinamento. O desenvolvedor como curador, não como digitador.</p>
+
+            <div class="vibe-grid">
+                <div class="vibe-text">
+                    <h3>O que é Vibe Coding?</h3>
+                    <p>É o processo onde você descreve **o que quer** em linguagem natural e a IA escreve o código. O fluxo de trabalho se torna um ciclo rápido de feedback humano e máquina.</p>
+                    <ul>
+                        <li><span class="highlight-text">➔</span> Ferramentas: Cursor, Windsurf, Copilot, Cline.</li>
+                        <li><span class="highlight-text">➔</span> Foco: Arquitetura, UX e Regras de Negócio.</li>
+                        <li><span class="highlight-text">➔</span> Execução: Deixada para a IA.</li>
+                    </ul>
+                </div>
+
+                <div class="vibe-demo">
+                    <div class="editor-window">
+                        <div class="editor-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="filename">app.js - Vibe Coding Demo</span>
+                        </div>
+                        <div class="editor-body" id="editorTyping">
+                            <!-- JS vai digitar aqui -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com <span class="highlight-text">IA</span> e Vibe Coding - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
